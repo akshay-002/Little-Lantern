@@ -4,7 +4,7 @@ Little Lantern is a bedtime story generator for children ages 5 to 10. Python co
 
 ## Architecture
 
-(docs/little-lantern-architecture.png).
+[Architecture Workflow](docs/little-lantern-architecture.png).
 
 ![Little Lantern architecture showing writer routing, judge and repair, final safety checks, and scoped edits](docs/little-lantern-architecture.png)
 
